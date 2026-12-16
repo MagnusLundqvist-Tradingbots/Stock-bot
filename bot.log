@@ -3262,3 +3262,6 @@
 2026-12-16 03:26:55,964 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
 2026-12-16 03:27:02,462 [WARNING] Telegram fejl: 400 - {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 2026-12-16 03:27:02,462 [INFO] Scan færdig. Positioner: 0
+2026-12-16 15:02:32,140 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
+2026-12-16 15:02:42,917 [ERROR] Nyheder fejl NVDA: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
+2026-12-16 15:02:57,312 [INFO] Scan færdig. Positioner: 0
