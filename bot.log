@@ -3308,3 +3308,10 @@
 2026-12-20 16:48:01,931 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
 2026-12-20 16:48:09,672 [WARNING] Telegram fejl: 400 - {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 2026-12-20 16:48:09,673 [INFO] Scan færdig. Positioner: 0
+2026-12-20 20:26:41,680 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
+2026-12-20 20:26:51,979 [ERROR] Nyheder fejl NVDA: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
+2026-12-20 20:27:03,138 [ERROR] Nyheder fejl AAPL: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
+2026-12-20 20:27:14,289 [ERROR] Nyheder fejl MSFT: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
+2026-12-20 20:27:25,465 [ERROR] Nyheder fejl CL=F: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
+2026-12-20 20:27:36,608 [ERROR] Nyheder fejl GC=F: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
+2026-12-20 20:27:37,609 [INFO] Scan færdig. Positioner: 0
