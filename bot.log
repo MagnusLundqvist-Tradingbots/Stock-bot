@@ -3315,3 +3315,5 @@
 2026-12-20 20:27:25,465 [ERROR] Nyheder fejl CL=F: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
 2026-12-20 20:27:36,608 [ERROR] Nyheder fejl GC=F: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
 2026-12-20 20:27:37,609 [INFO] Scan færdig. Positioner: 0
+2026-12-21 00:09:45,887 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
+2026-12-21 00:09:52,281 [INFO] Scan færdig. Positioner: 0
