@@ -3331,3 +3331,5 @@
 2026-12-22 20:11:29,658 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
 2026-12-22 20:11:38,795 [WARNING] Telegram fejl: 400 - {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 2026-12-22 20:11:38,796 [INFO] Scan færdig. Positioner: 0
+2026-12-23 01:00:14,584 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
+2026-12-23 01:00:21,904 [INFO] Scan færdig. Positioner: 0
