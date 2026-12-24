@@ -3347,3 +3347,6 @@
 2026-12-24 17:00:13,767 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
 2026-12-24 17:00:23,548 [INFO] Ikke nok kapital til LONG CL=F
 2026-12-24 17:00:26,461 [INFO] Scan færdig. Positioner: 0
+2026-12-24 21:55:38,043 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
+2026-12-24 21:55:44,590 [WARNING] Telegram fejl: 400 - {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+2026-12-24 21:55:44,590 [INFO] Scan færdig. Positioner: 0
