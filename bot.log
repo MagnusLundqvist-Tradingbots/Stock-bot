@@ -3397,3 +3397,7 @@
 2026-12-30 02:24:16,253 [INFO] Scan færdig. Positioner: 0
 2026-12-30 10:16:42,413 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
 2026-12-30 10:16:48,955 [INFO] Scan færdig. Positioner: 0
+2026-12-30 18:15:03,632 [INFO] 🚀 Stock Trading Bot starter... Kapital: 10607.70
+2026-12-30 18:15:14,782 [ERROR] Nyheder fejl NVDA: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
+2026-12-30 18:15:26,121 [ERROR] Nyheder fejl AAPL: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=10)
+2026-12-30 18:15:33,123 [INFO] Scan færdig. Positioner: 0
